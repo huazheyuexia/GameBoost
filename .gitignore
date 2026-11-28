@@ -1,0 +1,26 @@
+# ---- 运行时产物 ----
+app/tools/*.exe
+app/tools/*.zip
+
+# ---- 用户数据（配置/日志/回放/录制）----
+app/testdata/
+app/testrec/
+*.log
+app-config.json
+
+# ---- 临时/调试 ----
+_*.ps1
+shot_*.png
+print_*.png
+launch_error.txt
+*.tmp
+
+# ---- Windows ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 编辑器 ----
+.vscode/
+.idea/
+*.swp
